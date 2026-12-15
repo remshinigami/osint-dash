@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Recon Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+  <div class="bar">
+    <div class="typegroup" aria-label="Target type">
+      <button class="tbtn active" data-type="username">Username</button>
+      <button class="tbtn" data-type="email">Email</button>
+      <button class="tbtn" data-type="phone">Phone</button>
+    </div>
+    <div class="searchwrap">
+      <input type="text" id="target" placeholder="Enter target..." autocomplete="off" spellcheck="false">
+      <button id="scan">Scan</button>
+    </div>
+  </div>
+  <div class="notice">
+    Authorized use only. Scan assets you own or have explicit written permission to assess. Passive public sources only.
+  </div>
+  <div class="stats">
+    <div class="stat"><span id="sModules">0</span><span class="statlabel">Modules</span></div>
+    <div class="stat"><span id="sHits">0</span><span class="statlabel">Findings</span></div>
+    <div class="stat"><span id="sState">Idle</span><span class="statlabel">Status</span></div>
+  </div>
+  <div class="grid" id="grid"></div>
+</div>
+<script src="modules.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
